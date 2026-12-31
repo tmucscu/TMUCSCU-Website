@@ -7,6 +7,7 @@ export type MemberType = {
   position: string;
   email: string;
   imageId?: string;
+  imagePath?: string;
 };
 
 const TeamCard = ({ member }: { member: MemberType }) => {
@@ -15,8 +16,7 @@ const TeamCard = ({ member }: { member: MemberType }) => {
   const getTextWidth = () => {
     if (
       !member.position.includes("Deputy") &&
-      !member.position.includes("Associate") &&
-      member.position !== "Systems Administrator"
+      !member.position.includes("Associate")
     ) {
       return "text-3xl";
     }
@@ -38,8 +38,9 @@ const TeamCard = ({ member }: { member: MemberType }) => {
         {member.position === "President" ? "" : member.position}
       </h1>
       <img
-        className="w-36 rounded-full"
-        src={getMemberImgSrc(member.imageId)}
+          className="w-36 h-36 rounded-full object-cover"
+          src={member.imagePath || getMemberImgSrc(member.imageId)}
+          alt={member.name}
       />
       <p className="mt-4">{member.name}</p>
       <p className="mb-10 hover:text-active dark:hover:text-activeDark">

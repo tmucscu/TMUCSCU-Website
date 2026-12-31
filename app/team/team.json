@@ -1,18 +1,18 @@
 {
   "President": [
     {
-      "name": "Hadi Jafar",
+      "name": "Amitoz Banga",
       "position": "President",
       "email": "president@tmucscu.com",
-      "imageId": "1tad1Bja_xPzLNnTnwjEvMw-aoTGZ_kCy"
+      "imagePath": "/team/amitoz-banga.jpg"
     }
   ],
   "Executives": [
     {
-      "name": "Amitoz Banga",
+      "name": "Suhail Moeen",
       "position": "VP Operations",
       "email": "operations@tmucscu.com",
-      "imageId": "1yUqfJYKCQDarLU34uLJ0-YajARCdNoFi"
+      "imagePath": "/team/suhail-moeen.jpg"
     },
     {
       "name": "Emaan Iqbal",
@@ -23,143 +23,168 @@
       "name": "Nehal Goel",
       "position": "VP Student Life",
       "email": "studentlife@tmucscu.com",
-      "imageId": "1q5cI1wQqQW4hX3Uc9MbbEW4BY-mkDlyz"
+      "imagePath": "/team/nehal-goel.jpg"
     },
     {
-      "name": "Ryan Pham",
+      "name": "Azeem Cochinwala",
       "position": "VP Finance",
       "email": "finance@tmucscu.com",
-      "imageId": "1_aEj-R6RSEhnGAIPKG_7p7NcyMrEPJZB"
+      "imagePath": "/team/azeem-cochinwala.jpg"
     },
     {
-      "name": "Karson Chan",
+      "name": "Mason Fang",
       "position": "VP Communications",
       "email": "communications@tmucscu.com",
-      "imageId": "1D8f7LmDoWn06lYnhMAbHZRV8f7A-yP43"
+      "imagePath": "/team/mason-fang.jpg"
     },
     {
-      "name": "Teodor Cirstoiu",
+      "name": "Faryal Siddiqui",
       "position": "VP Careers & Co-op",
       "email": "careersandcoop@tmucscu.com",
-      "imageId": "1ftJgXGbw-6VAeZOAl8UvMDGHrJ9qKVs6"
+      "imagePath": "/team/faryal-siddiqui.jpg"
+    },
+    {
+    "name": "Fatima Rehan",
+    "position": "VP Sponsorships",
+    "email": "sponsorships@tmucscu.com",
+    "imagePath": "/team/fatima-rehan.jpg"
+    },
+    {
+      "name": "Maruf Ahmed",
+      "position": "Systems Administrator",
+      "email": "sysadmin@tmucscu.com",
+      "imagePath": "/team/maruf-ahmed.jpg"
     }
   ],
   "Representatives": [
     {
-      "name": "Stephen Tao",
+      "name": "Prachi Patel",
       "position": "Fourth Year Rep",
-      "email": "s1tao@ryerson.ca",
-      "imageId": "1Ine2D4hG7z2RNUdUgJaqeyBXCEDCYoxD"
+      "email": "p17patel@torontomu.ca",
+      "imagePath": "/team/prachi-patel.jpg"
     },
     {
       "name": "Rajab Rehan",
       "position": "Fourth Year Rep",
       "email": "rajab.rehan@torontomu.ca",
-      "imageId": "1Akr3aetgT7zk_L-24i-IYo9_xY9xwV-q"
+      "imagePath": "/team/rajab-rehan.jpg"
     },
     {
-      "name": "Suhail Moeen",
+      "name": "Ayesha Rashid",
       "position": "Third Year Rep",
-      "email": "suhail.moeen@torontomu.ca",
-      "imageId": "1iydDzuqr7kbgtaHkXwhYbHGPsd_3W637"
-    },
-    {
-      "name": "Fatima Rehan",
-      "position": "Second Year Rep",
-      "email": "f1rehan@torontomu.ca",
-      "imageId": "1Ns1F0ZicFvjWPGsULyUKcdK3CvNi-LeO"
+      "email": "ayesha.rashid@torontomu.ca",
+      "imagePath": "/team/ayesha-rashid.jpg"
     },
     {
       "name": "Pranavi Landeri",
-      "position": "First Year Rep",
+      "position": "Second Year Rep",
       "email": "pranavi.landeri@torontomu.ca",
-      "imageId": "1pinsoP8t39CRkzLOaaI2guShMfb2FJZ4"
+      "imagePath": "/team/pranavi-landeri.jpg"
+    },
+    {
+      "name": "Athena Perez",
+      "position": "First Year Rep",
+      "email": "a11perez@torontomu.ca",
+      "imagePath": "/team/athena-perez.jpg"
     }
   ],
   "Marketing": [
     {
-      "name": "Andrae Cari",
-      "position": "Co-Marketing Director",
-      "email": "marketing@tmucscu.com",
-      "imageId": "1rHA_KmDN5Lx7VhN6kMNa7I5QBV4V0fkM"
-    },
-    {
-      "name": "Vivian Fang",
-      "position": "Co-Marketing Director",
-      "email": "marketing@tmucscu.com",
-      "imageId": "1LIc7Gvfh8GQdiD7Ti0PCbTOBKlP9GxNl"
-    },
-    {
-      "name": "Brian Lee",
-      "position": "Photographer",
-      "email": "b14lee@torontomu.ca",
-      "imageId": "162a5zOUxyNkDLNVBdMYCh38YO1YKnWLK"
-    },
-    {
       "name": "Brendon Cari",
+      "position": "Marketing Director",
+      "email": "marketing@tmucscu.com",
+      "imagePath": "/team/brendon-cari.jpg"
+    },
+    {
+      "name": "Sonali Chatrani",
       "position": "Marketing Associate",
-      "email": "brendon.cari@torontomu.ca"
+      "email": "sonali.chatrani@torontomu.ca",
+      "imagePath": "/team/sonali-chatrani.jpg"
+    },
+    {
+      "name": "Nabaha Syed",
+      "position": "Social Media Manager",
+      "email": "nabaha.syed@torontomu.ca",
+      "imagePath": "/team/nabaha-syed.jpg"
+    },
+    {
+      "name": "Humayra Raisha",
+      "position": "Photographer",
+      "email": "humayra.raisha@torontomu.ca",
+      "imagePath": "/team/humayra-raisha.jpg"
+    },
+    {
+      "name": "Aayan Areejo",
+      "position": "Photographer",
+      "email": "aayan.areejo@torontomu.ca",
+      "imagePath": "/team/aayan-areejo.jpg"
+    },
+    {
+      "name": "Aleeza Mohsin",
+      "position": "Graphic Designer",
+      "email": "aleeza.mohsin@torontomu.ca"
     }
   ],
   "Deputies": [
     {
-      "name": "Jeffrey Ye",
+      "name": "Arsal Abrar",
       "position": "Deputy VP Operations",
-      "email": "jeffrey.ye@torontomu.ca",
-      "imageId": "10QsHYHFnl9RRFkijQcI_H2q069_8WKJp"
+      "email": "arsal.abrar@torontomu.ca",
+      "imagePath": "/team/arsal-abrar.jpg"
     },
     {
       "name": "Ian Macwan",
       "position": "Deputy VP Academics",
       "email": "ian.macwan@torontomu.ca",
-      "imageId": "1RTl788jm8Zsh5RulCcZxI2cJRvis5QWZ"
+      "imagePath": "/team/ian-macwan.jpeg"
     },
     {
       "name": "Riyan Kassam",
       "position": "Deputy VP Student Life",
       "email": "riyan.kassam@torontomu.ca",
-      "imageId": "1NRphUlwRsrSTRJZ9K0dstdF8eCAqRGcX"
+      "imagePath": "/team/riyan-kassam.jpg"
     },
     {
-      "name": "Sofia Pham",
+      "name": "Nabaha Syed",
       "position": "Deputy VP Finance",
-      "email": "sofia.pham@torontomu.ca",
-      "imageId": "1qAg5Zfo-fOIX8ljgFToMW59SP60u0e0A"
+      "email": "nabaha.syed@torontomu.ca",
+      "imagePath": "/team/nabaha-syed.jpg"
     },
     {
-      "name": "Mason Fang",
+      "name": "Eric Zheng",
+      "position": "Deputy VP Communications",
+      "email": "eric.na.zheng@torontomu.ca",
+      "imagePath": "/team/eric-zheng.jpg"
+    },
+    {
+      "name": "Jennifer Nguyen",
       "position": "Deputy VP Careers & Co-op",
-      "email": "mason.fang@torontomu.ca",
-      "imageId": "1OlUmkQGwcEU9hCyk6at_NmBo4ERwIuQw"
+      "email": "jennifer.n.nguyen@torontomu.ca",
+      "imagePath": "/team/jennifer-nguyen.jpg"
     },
     {
-      "name": "Faryal Siddiqui",
-      "position": "Deputy VP Careers & Co-op",
-      "email": "faryal.siddiqui@torontomu.ca",
-      "imageId": "1936DcrKyikX8VnjsejQw73br1Qn3zgYm"
+      "name": "Areej Ubaid",
+      "position": "Deputy VP Sponsorships",
+      "email": "areej.ubaid@torontomu.ca",
+      "imagePath": "/team/areej-ubaid.jpg"
     },
     {
-      "name": "Maruf Ahmed",
+      "name": "Nadine Khaiar",
       "position": "Deputy Third Year Rep",
-      "email": "maruf.ahmed@torontomu.ca",
-      "imageId": "1H0r-5KJb_dUAI09XxzDHNFc-43DKrb0t"
+      "email": "nadine.khaiar@torontomu.ca",
+      "imagePath": "/team/nadine-khaiar.png"
     },
     {
-      "name": "Jacob Mobin",
+      "name": "Ayutansh Gupta",
       "position": "Deputy Second Year Rep",
-      "email": "jacob.mobin@torontomu.ca",
-      "imageId": "1_Lw8A6rbMNwdzhe43QHBqB1kt0yMADN8"
+      "email": "ayu.gupta@torontomu.ca",
+      "imagePath": "/team/ayutansh-gupta.jpg"
     },
     {
-      "name": "Ayu Gupta",
+      "name": "Kyle Jeremiah Hernandez",
       "position": "Deputy First Year Rep",
-      "email": "ayu.gupta@torontomu.ca"
-    },
-    {
-      "name": "Jennifer Chung",
-      "position": "Systems Administrator",
-      "email": "sysadmin@tmucscu.com",
-      "imageId": "1vzSkVUIjY6Ukf0mDEy4RCwmVrzosHMRu"
+      "email": "kyle.hernandez@torontomu.ca",
+      "imagePath": "/team/kyle-hernandez.jpg"
     }
   ],
   "Associates": [
@@ -167,19 +192,19 @@
       "name": "May Le",
       "position": "Academics Associate",
       "email": "van.le@torontomu.ca",
-      "imageId": "1SZoQo8SSUhoZ5YnMTtcHUaMuHlGdy8Vm"
+      "imagePath": "/team/may-le.jpg"
     },
     {
       "name": "Saloni Patel",
       "position": "Student Life Associate",
       "email": "saloni.m.patel@torontomu.ca",
-      "imageId": "142pMu_KPsAfU-zVsT2ghQLRijGPz8N8t"
+      "imagePath": "/team/saloni-patel.jpg"
     },
     {
-      "name": "Jennifer Nguyen",
+      "name": "Adan Khalid",
       "position": "Careers & Co-op Associate",
-      "email": "jennifer.n.nguyen@torontomu.ca",
-      "imageId": "1kZiPYKh8CXOxTw0eU31fonTYGY6S7LcF"
+      "email": "adan.khalid@torontomu.ca",
+      "imagePath": "/team/adan-khalid.jpg"
     }
   ]
 }
